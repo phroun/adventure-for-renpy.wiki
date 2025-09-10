@@ -1,6 +1,6 @@
 ## [[Labels]]
 
-### [General Labels:](https://github.com/phroun/adventure-for-renpy/wiki/Labels#general-labels)
+### General Labels:
 
 [adventure_input](https://github.com/phroun/adventure-for-renpy/wiki/Labels#adventure_input)
 
@@ -12,9 +12,19 @@
 
 ## [[Screens]]
 
+### Customizable Screens:
+
+[adventure_underlay](https://github.com/phroun/adventure-for-renpy/wiki/Screens#adventure_underlay)
+
+[adventure_overlay](https://github.com/phroun/adventure-for-renpy/wiki/Screens#adventure_overlay)
+
+[adventure_tooltip](https://github.com/phroun/adventure-for-renpy/wiki/Screens#adventure_tooltip)
+
+[adventure_toolbar](https://github.com/phroun/adventure-for-renpy/wiki/Screens#adventure_toolbar)
+
 ## [[Classes]]
 
-### [Displayable Classes](https://github.com/phroun/adventure-for-renpy/wiki/Classes#displayable-classes)
+### Displayable Classes:
 
 [AdventureStore](https://github.com/phroun/adventure-for-renpy/wiki/Classes#adventurestore)
 
