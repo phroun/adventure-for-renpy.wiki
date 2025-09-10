@@ -198,7 +198,7 @@ Used in the `init python` section of your `script.rpy`.
 
 [[Classes/AdventureStore]] - Constructor for the `adventure` store which holds all Configuration Options and state variables.
 
-[[Classes/AdventureNineSliceFrame]] - Used for choice prompts, toolbar backdrop, and more.  A simple Nine Slice displayable for rectangular backgounds which retrieves its margin data from `adventure.margins`, and allows for child content.
+[[Classes/AdventureNineSliceFrame]] - A simple Nine Slice displayable for rectangular backgounds which retrieves its margin data from `adventure.margins`, and allows for child content. Used for choice prompts and toolbar background.
 
 ## Internal Classes
 
