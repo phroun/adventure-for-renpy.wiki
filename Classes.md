@@ -12,7 +12,7 @@ A simple Nine Slice displayable for rectangular backgounds which retrieves its m
 
 ## AdventureGetMousePosition
 
-Used internally by the `adventure_interaction` screen for tracking mouse interactions.
+Used internally by the `[[adventure_interaction|Screens#adventure_interaction]]` screen for tracking mouse interactions.
 
 ## AdventureBaseConditionProcessor
 
