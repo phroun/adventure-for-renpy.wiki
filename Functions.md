@@ -18,7 +18,7 @@ Used to initialize the Adventure system.  It is called automatically the first t
 
 Called to change the active Toolbar tool
 
-## adventure_escape_renpy]]
+## [[adventure_escape_renpy]]
 
 Called to escape character for printable Ren'Py text
 
@@ -28,7 +28,7 @@ Called to escape character for printable Ren'Py text
 
 Called to declare a new flag
 
-## adventure_declare_flags]]
+## [[adventure_declare_flags]]
 
 Called to declare multiple new flags
 
