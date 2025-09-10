@@ -187,19 +187,3 @@ Used in the `init python` section of your `script.rpy`.
 ***
 
 # [[Classes]]
-
-## Displayable Classes
-
-[[Classes/AdventureStore]] - Constructor for the `adventure` store which holds all Configuration Options and state variables.
-
-[[Classes/AdventureNineSliceFrame]] - A simple Nine Slice displayable for rectangular backgounds which retrieves its margin data from `adventure.margins`, and allows for child content. Used for choice prompts and toolbar background.
-
-## Internal Classes
-
-[[Classes/AdventureGetMousePosition]] - Used internally by the `adventure_interaction` screen for tracking mouse interactions.
-
-[[Classes/AdventureBaseConditionProcessor]]
-
-[[Classes/AdventureConditionValidator]]
-
-[[Classes/AdventureConditionEvaluator]]
