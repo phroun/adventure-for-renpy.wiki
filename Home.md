@@ -12,7 +12,9 @@ Welcome to the adventure-for-renpy wiki!
 
 ***
 
-# [[Configuration Options]] - Used in the `init python` section of your `script.rpy`.
+# [[Configuration Options]]
+
+Used in the `init python` section of your `script.rpy`.
 
 ## Editor Options
 
