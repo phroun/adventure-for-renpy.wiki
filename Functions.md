@@ -96,7 +96,7 @@ Called to manually cascade flags (useful prior to `check_condition`)
 
 Extracts the presence or value of a {braced_tag} from a string
 
-# Internal Functions:
+# Other Internal Functions:
 
 ## [[adventure_tooltip]]
 
