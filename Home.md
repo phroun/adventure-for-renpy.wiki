@@ -108,6 +108,12 @@ Used in the `init python` section of your `script.rpy`.
 
 # [[Functions]]
 
+## Player Functions:
+
+[[Functions/player_chooses_to]] - Called to check if an action has occurred
+
+[[Functions/player_examines]] - Shortcut for multiple sets of 'elif payer_chooses_to("examine *x*"): say y'
+
 ## General Functions:
 
 [[Functions/adventure_set_tool]] - Called to change the active Toolbar tool
