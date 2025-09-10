@@ -112,7 +112,7 @@ Used in the `init python` section of your `script.rpy`.
 
 [[Functions/player_chooses_to]] - Called to check if an action has occurred
 
-[[Functions/player_examines]] - Shortcut for multiple sets of 'elif payer_chooses_to("examine *x*"): say y'
+[[Functions/player_examines]] - Shortcut for multiple sets of 'elif payer_chooses_to("examine _x_"): say _y_'
 
 ## General Functions:
 
