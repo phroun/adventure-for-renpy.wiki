@@ -8,19 +8,39 @@ Used in the `init python` section of your `script.rpy`.
         adventure.guiscale  = 2
 ```
 
-## Tooltip Options
+# Tooltip Options
 
-[[Configuration Options/tooltip_xpos]] = 0.5
+## [[tooltip_xpos]]
 
-[[Configuration Options/tooltip_ypos]] = 20
+```rpy
+        adenture.tooltip_xpos = 0.5
+```
 
-[[Configuration Options/tooltip_size]] = 18
+## [[tooltip_ypos]]
 
-[[Configuration Options/tooltip_bg_opacity]] = 0.5
+```rpy
+        adventure.tooltip_ypos = 20
+```
 
-[[Configuration Options/action_tip]] = True
+## [[tooltip_size]]
 
-## Interactable Verb Icon Options
+```rpy
+        adventure.tooltip_size = 18
+```
+
+## [[tooltip_bg_opacity]]
+
+```rpy
+        adventure.tooltip_bg_opacity = 0.5
+```
+
+## [[action_tip]]
+
+```rpy
+        adventure.action_tip = True
+```
+
+# Interactable Verb Icon Options
 
 [[Configuration Options/images_base]] = "images"
 
@@ -30,7 +50,7 @@ Used in the `init python` section of your `script.rpy`.
 
 [[Configuration Options/icon_padding]] = 5
 
-## Toolbar Options
+# Toolbar Options
 
 [[Configuration Options/toolbar_position]] = "bottom"
 
@@ -58,7 +78,7 @@ Used in the `init python` section of your `script.rpy`.
 
 [[Configuration Options/toolbar_draw_order_reversed]] = False
 
-## Choice Menu Options
+# Choice Menu Options
 
 [[Configuration Options/choice_position]] = "right"
 
@@ -74,7 +94,7 @@ Used in the `init python` section of your `script.rpy`.
 
 [[Configuration Options/choice_textcolor_selected]] = "#003333"
 
-## Configuration Dictionaries
+# Configuration Dictionaries
 
 [[Configuration Options/margins]] — Margins for images used by the `AdventureNineSlice` displayable class 
 
@@ -91,5 +111,3 @@ Used in the `init python` section of your `script.rpy`.
 [[Configuration Options/tool_verbs]] - List of verbs assigned to each Toolbar tool
 
 [[Configuration Options/choice_positions]] - Geometry for each predefined Choice Menu position
-
-***
