@@ -5,8 +5,8 @@ Used in the `init python` section of your `script.rpy`.
 ## [[guiscale]]
 
 ```rpy
-    init python:
-        adventure.guiscale  = 2
+init python:
+    adventure.guiscale  = 2
 ```
 
 # Tooltip Options
