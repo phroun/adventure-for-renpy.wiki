@@ -2,11 +2,11 @@
 
 ## AdventureStore
 
-Constructor for the `adventure` store which holds all Configuration Options and state variables.
+Constructor for the `adventure` store which holds all [[Configuration Options]] and state variables.
 
 ## AdventureNineSliceFrame
 
-A simple Nine Slice displayable for rectangular backgounds which retrieves its margin data from `adventure.margins`, and allows for child content. Used for choice prompts and toolbar background.
+A simple Nine Slice displayable for rectangular backgounds which retrieves its margin data from `adventure.margins`, and allows for child content. Used for [[Choice Menu|Choice Menus]] prompts and [[Toolbar]] background.
 
 # Internal Classes
 
