@@ -52,6 +52,24 @@ Called to validate syntax of a flag condition expression string
 
 Called to evaluate a flag condition expression string
 
+# Utility Functions:
+
+## [[adventure_cached_exists]]
+
+Checks for existence of a file in the distribution; caches the result
+
+## [[adventure_icon]]
+
+Searches for an icon in the iconset, falling back to the default iconset
+
+## [[adventure_toolbar_icon]]
+
+Searches for a toolbar icon in the toolbar iconset, falling back to the default toolbar iconset
+
+## [[adventure_capitalize_first_letter]]
+
+Capitalize the first letter of a given string, leaving the rest unchanged
+
 # Internal Flag Related Functions:
 
 ## [[adventure_set_scene]]
@@ -73,24 +91,6 @@ Called to remove flags from a set
 ## [[adventure_boil_flgs]]
 
 Called to manually cascade flags (useful prior to `check_condition`)
-
-# Utility Functions:
-
-## [[adventure_cached_exists]]
-
-Checks for existence of a file in the distribution; caches the result
-
-## [[adventure_icon]]
-
-Searches for an icon in the iconset, falling back to the default iconset
-
-## [[adventure_toolbar_icon]]
-
-Searches for a toolbar icon in the toolbar iconset, falling back to the default toolbar iconset
-
-## [[adventure_capitalize_first_letter]]
-
-Capitalize the first letter of a given string, leaving the rest unchanged
 
 ## [[adventure_extract_tag]]
 
