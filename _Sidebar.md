@@ -13,3 +13,9 @@
 ## [[Screens]]
 
 ## [[Classes]]
+
+### [Displayable Classes](https://github.com/phroun/adventure-for-renpy/wiki/Classes#displayable-classes)
+
+[AdventureStore](https://github.com/phroun/adventure-for-renpy/wiki/Classes#adventurestore)
+
+[AdventureNineSliceFrame](https://github.com/phroun/adventure-for-renpy/wiki/Classes#adventureninesliceframe)
