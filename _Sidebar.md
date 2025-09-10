@@ -1,6 +1,6 @@
 ## [[Labels]]
 
-[General Labels:](https://github.com/phroun/adventure-for-renpy/wiki/Labels#general-labels)
+### [General Labels:](https://github.com/phroun/adventure-for-renpy/wiki/Labels#general-labels)
 
 [adventure_input](https://github.com/phroun/adventure-for-renpy/wiki/Labels#adventure_input)
 
