@@ -17,7 +17,7 @@ label my_room:
     if player_chooses_to("exit"):
         jump game_end
 
-    jump loop
+    jump .loop
 
 ```
 
