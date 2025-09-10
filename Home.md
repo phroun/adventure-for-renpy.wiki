@@ -14,8 +14,10 @@ Visit the official (Adventure for Ren'Py Blog:
 
 [github.com/phroun/adventure-for-renpy/releases/latest](https://github.com/phroun/adventure-for-renpy/releases/latest)
 
-# [[Functions]]
+# Submit Bug Reports or Feature Requests
 
-# [[Screens]]
+[github.com/phroun/adventure-for-renpy/issues](https://github.com/phroun/adventure-for-renpy/issues)
 
-# [[Classes]]
+# Support the Project
+
+[ko-fi.com/jeffday](https://ko-fi.com/F2F61JR2B4)
