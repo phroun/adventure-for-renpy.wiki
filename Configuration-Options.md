@@ -5,6 +5,7 @@ Used in the `init python` section of your `script.rpy`.
 ## [[guiscale]]
 
 ```rpy
+    init python:
         adventure.guiscale  = 2
 ```
 
