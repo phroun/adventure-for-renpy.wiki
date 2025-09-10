@@ -10,7 +10,7 @@ See the documentation index in the sidebar.
 
 # Download the Latest Release
 
-From [GitHub - Releases - Latest](https://github.com/phroun/adventure-for-renpy/releases/latest)
+[github.com/phroun/adventure-for-renpy/releases/latest](https://github.com/phroun/adventure-for-renpy/releases/latest)
 
 # [[Functions]]
 
