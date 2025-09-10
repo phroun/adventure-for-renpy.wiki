@@ -8,7 +8,9 @@ See the documentation index in the sidebar.
 
 [Visit the official (Adventure for Ren'Py Blog](https://adventure-for-renpy.blogspot.com/)
 
-# [[Configuration Options]]
+# Download the Latest Release
+
+From [GitHub - Releases - Latest](https://github.com/phroun/adventure-for-renpy/releases/latest)
 
 # [[Functions]]
 
