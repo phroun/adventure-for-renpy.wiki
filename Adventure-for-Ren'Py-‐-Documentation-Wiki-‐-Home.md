@@ -4,12 +4,6 @@ Welcome to the adventure-for-renpy wiki!
 
 # [[Labels]]
 
-## General Labels:
-
-[[Labels/adventure_input]] - Called to initiate an Interactive Adventure Room
-
-[[Labels/adventure_icon_prompt]] - Called to display a side-by-side Icon Prompt
-
 ***
 
 # [[Configuration Options]]
