@@ -10,7 +10,11 @@ Visit the official (Adventure for Ren'Py Blog:
 
 [adventure-for-renpy.blogspot.com](https://adventure-for-renpy.blogspot.com/)
 
-If this is your first Adventure project, folow [#001: Creating Your First Avenure for Ren'Py Project](https://adventure-for-renpy.blogspot.com/2025/09/001-creating-your-first-adventure-for.html)
+If this is your first Adventure project, follow [#001: Creating Your First Avenure for Ren'Py Project](https://adventure-for-renpy.blogspot.com/2025/09/001-creating-your-first-adventure-for.html)
+
+Other Essential Guides:
+
+[#002: How Commands are Matched](https://adventure-for-renpy.blogspot.com/2025/09/002-how-commands-are-matched.html)
 
 # Download the Latest Release
 
