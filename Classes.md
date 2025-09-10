@@ -1,6 +1,6 @@
 # Displayable Classes
 
-## [[AdventureStore]]
+## [[Classes/AdventureStore]]
 
 Constructor for the `adventure` store which holds all [[Configuration Options]] and state variables.
 
