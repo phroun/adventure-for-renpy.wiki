@@ -4,7 +4,7 @@ Welcome to the adventure-for-renpy wiki!
 
 # [[Labels]]
 
-General Labels:
+## General Labels:
 
 [[Labels/adventure_input]] - Called to initiate an Interactive Adventure Room
 
@@ -12,15 +12,15 @@ General Labels:
 
 ***
 
-[[Functions]]
+# [[Functions]]
 
-General Functions:
+## General Functions:
 
 [[Functions/adventure_set_tool]] - Called to change the active Toolbar tool
 
 [[Functions/adventure_escape_renpy]] - Called to escape character for printable Ren'Py text
 
-Flag Related Functions:
+## Flag Related Functions:
 
 [[Functions/adventure_declare_flag]] - Called to declare a new flag
 
@@ -36,7 +36,7 @@ Flag Related Functions:
 
 [[Functions/adventure_check_condition]] - Called to evaluate a flag condition expression string
 
-Internal Flag Related Functions:
+## Internal Flag Related Functions:
 
 [[Functions/adventure_set_scene]] - Called to set temporary this-scene-only flags
 
@@ -48,7 +48,7 @@ Internal Flag Related Functions:
 
 [[Functions/adventure_boil_flgs]] - Called to manually cascade flags (useful prior to check_condition)
 
-Utility Functions:
+## Utility Functions:
 
 [[Functions/adventure_cached_exists]] - Checks for existence of a file in the distribution; caches the result
 
@@ -60,7 +60,7 @@ Utility Functions:
 
 [[Functions/adventure_extract_tag]] - Extracts the presence or value of a {braced_tag} from a string
 
-Internal Functions:
+## Internal Functions:
 
 [[Functions/adventure_init]] - Used to initialize the system the first tim adventure_input is invoked
 
@@ -68,9 +68,9 @@ Internal Functions:
 
 ***
 
-[[Screens]]
+# [[Screens]]
 
-Customizable Screens (By Overriding)
+## Customizable Screens (By Overriding)
 
 [[Screens/adventure_underlay]] - Shown above the scene, but underneath the Editor & Toolbar layer
 
@@ -80,7 +80,7 @@ Customizable Screens (By Overriding)
 
 [[Screens/adventure_toolbar]] - If you replace the overlay, you can use adventure_toolbar to add the toolbar back into it
 
-Internal Screens:
+## Internal Screens:
 
 [[Screens/adventure_interaction]] - Used internally by the adventure_input label
 
