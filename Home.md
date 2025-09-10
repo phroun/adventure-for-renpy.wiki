@@ -2,7 +2,7 @@ Welcome to the adventure-for-renpy wiki!
 
 # Documentation
 
-See the documentation index in the sidebar.
+See the documentation index in the sidebar, but to get started with the very first basics you should learn about [adventure_input](https://github.com/phroun/adventure-for-renpy/wiki/Labels#adventure_input), [player_chooses_to](https://github.com/phroun/adventure-for-renpy/wiki/Functions#player_chooses_to) and [player_examines](https://github.com/phroun/adventure-for-renpy/wiki/Functions#player_examines).
 
 # How-To Guides
 
