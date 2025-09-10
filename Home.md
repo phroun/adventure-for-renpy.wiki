@@ -56,7 +56,7 @@ Used in the `init python` section of your `script.rpy`.
 
 [[Configuration Options/toolbar_margin_edge]] = 40
 
-[[Configuration Options/toolbar_margin_start] = 20
+[[Configuration Options/toolbar_margin_start]] = 20
 
 [[Configuration Options/toolbar_margin_end]] = 20
 
