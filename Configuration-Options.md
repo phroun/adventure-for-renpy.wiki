@@ -13,7 +13,7 @@ Used in the `init python` section of your `script.rpy`.
 ## [[tooltip_xpos]]
 
 ```rpy
-        adenture.tooltip_xpos = 0.5
+        adventure.tooltip_xpos = 0.5
 ```
 
 ## [[tooltip_ypos]]
@@ -42,72 +42,216 @@ Used in the `init python` section of your `script.rpy`.
 
 # Interactable Verb Icon Options
 
-[[Configuration Options/images_base]] = "images"
+## [[images_base]]
 
-[[Configuration Options/iconset]] = "free-icons"
+```rpy
+        adventure.images_base = "images"
+```
 
-[[Configuration Options/iconzoom]] = 0.1
+## [[iconset]]
 
-[[Configuration Options/icon_padding]] = 5
+```rpy
+        adventure.iconset = "free-icons"
+```
+
+## [[iconzoom]]
+
+```rpy
+        adventure.iconzoom = 0.1
+```
+
+## [[icon_padding]]
+
+```rpy
+        adventure.icon_padding = 5
+```
 
 # Toolbar Options
 
-[[Configuration Options/toolbar_position]] = "bottom"
+## [[toolbar_position]]
 
-[[Configuration Options/toolbar_icons_base]] = "images"
+```rpy
+        adventure.toolbar_position = "bottom"
+```
 
-[[Configuration Options/toolbar_iconset]] = "free-icons"
+## [[toolbar_icons_base]]
 
-[[Configuration Options/toolbar_iconzoom]] = 0.1
+```rpy
+        adventure.toolbar_icons_base = "images"
+```
 
-[[Configuration Options/toolbar_anchor]] = 0.5
+## [[toolbar_iconset]]
 
-[[Configuration Options/toolbar_margin_edge]] = 40
+```rpy
+        adventure.toolbar_iconset = "free-icons"
+```
 
-[[Configuration Options/toolbar_margin_start]] = 20
+## [[toolbar_iconzoom]]
 
-[[Configuration Options/toolbar_margin_end]] = 20
+```rpy
+        adventure.toolbar_iconzoom = 0.1
+```
 
-[[Configuration Options/toolbar_bg_opacity]] = 0.5
+## [[toolbar_anchor]]
 
-[[Configuration Options/toolbar_icons]] = ["auto", "ex", "inventory"]
+```rpy
+        adventure.toolbar_anchor = 0.5
+```
 
-[[Configuration Options/toolbar_menu]] = "touch_only"
+## [[toolbar_margin_edge]]
 
-[[Configuration Options/toolbar_inventory_expand]] = True
+```rpy
+        adventure.toolbar_margin_edge = 40
+```
 
-[[Configuration Options/toolbar_draw_order_reversed]] = False
+## [[toolbar_margin_start]]
+
+```rpy
+        adventure.toolbar_margin_start = 20
+```
+
+## [[toolbar_margin_end]]
+
+```rpy
+        adventure.toolbar_margin_end = 20
+```
+
+## [[toolbar_bg_opacity]]
+
+```rpy
+        adventure.toolbar_bg_opacity = 0.5
+```
+
+## [[toolbar_icons]]
+
+```rpy
+        adventure.toolbar_icons = ["auto", "ex", "inventory"]
+```
+
+## [[toolbar_menu]]
+
+```rpy
+        adventure.toolbar_menu = "touch_only"
+```
+
+## [[toolbar_inventory_expand]]
+
+```rpy
+        adventure.toolbar_inventory_expand = True
+```
+
+## [[toolbar_draw_order_reversed]]
+
+```rpy
+        adventure.toolbar_draw_order_reversed = False
+```
 
 # Choice Menu Options
 
-[[Configuration Options/choice_position]] = "right"
+## [[choice_position]]
 
-[[Configuration Options/choice_frame]] = "adventure/images/choice-frame.png"
+```rpy
+        adventure.choice_position = "right"
+```
 
-[[Configuration Options/choice_frame_hover]] = "adventure/images/choice-frame-hover.png"
+## [[choice_frame]]
 
-[[Configuration Options/choice_frame_selected]] = None
+```rpy
+        adventure.choice_frame = "adventure/images/choice-frame.png"
+```
 
-[[Configuration Options/choice_textcolor]] = "#000000"
+## [[choice_frame_hover]]
 
-[[Configuration Options/choice_textcolor_hover]] = "#ffff00"
+```rpy
+        adventure.choice_frame_hover = "adventure/images/choice-frame-hover.png"
+```
 
-[[Configuration Options/choice_textcolor_selected]] = "#003333"
+## [[choice_frame_selected]]
+
+```rpy
+        adventure.choice_frame_selected = None
+```
+
+## [[choice_textcolor]]
+
+```rpy
+        adventure.choice_textcolor = "#000000"
+```
+
+## [[choice_textcolor_hover]]
+
+```rpy
+        adventure.choice_textcolor_hover = "#ffff00"
+```
+
+## [[choice_textcolor_selected]]
+
+```rpy
+        adventure.choice_textcolor_selected = "#003333"
+```
 
 # Configuration Dictionaries
 
-[[Configuration Options/margins]] — Margins for images used by the `AdventureNineSlice` displayable class 
+## [[margins]]
 
-[[Configuration Options/toolbar_hints]] - Tooltip Hints for Toolbar Buttons
+Margins for images used by the `AdventureNineSlice` displayable class 
 
-[[Configuration Options/tool_icons]] - Icon Filenames for Toolbar Buttons
+```rpy
+        adventure.margins
+```
 
-[[Configuration Options/verb_icons]] - Icon Filenames for Interactable Verb Icons
+## [[toolbar_hints]]
 
-[[Configuration Options/verb_aliases]] - Turn short or ambiguous verbs into their uniform canonical form
+Tooltip Hints for Toolbar Buttons
 
-[[Configuration Options/tag_aliases]] - Global or per-room partial or full aliases for tags on either side of the match
+```rpy
+        adventure.toolbar_hints
+```
 
-[[Configuration Options/tool_verbs]] - List of verbs assigned to each Toolbar tool
+## [[tool_icons]]
 
-[[Configuration Options/choice_positions]] - Geometry for each predefined Choice Menu position
+Icon Filenames for Toolbar Buttons
+
+```rpy
+        adventure.tool_icons
+```
+
+## [[verb_icons]]
+
+Icon Filenames for Interactable Verb Icons
+
+```rpy
+        adventure.verb_icons
+```
+
+## [[verb_aliases]]
+
+Turn short or ambiguous verbs into their uniform canonical form
+
+```rpy
+        adventure.verb_aliases
+```
+
+## [[tag_aliases]]
+
+Global or per-room partial or full aliases for tags on either side of the match
+
+```rpy
+        adventure.tag_aliases
+```
+
+## [[tool_verbs]]
+
+List of verbs assigned to each Toolbar tool
+
+```rpy
+        adventure.tool_verbs
+```
+
+## [[choice_positions]]
+
+Geometry for each predefined Choice Menu position
+
+```rpy
+        adventure.choice_positions
+```
