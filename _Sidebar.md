@@ -6,11 +6,11 @@
 
 [adventure_icon_prompt](https://github.com/phroun/adventure-for-renpy/wiki/Labels#adventure_icon_prompt)
 
-[[...|Labels]]
+[[see all...|Labels]]
 
 ## Configuration Options
 
-[[...|Configuration Options]]
+[[see al...|Configuration Options]]
 
 ## Functions
 
@@ -54,7 +54,7 @@
 
 [adventure_capitalize_first_letter](https://github.com/phroun/adventure-for-renpy/wiki/Functions#adventure_capitalize_first_letter)
 
-[[...|Functions]]
+[[see all...|Functions]]
 
 ## Screens
 
@@ -68,7 +68,7 @@
 
 [adventure_toolbar](https://github.com/phroun/adventure-for-renpy/wiki/Screens#adventure_toolbar)
 
-[[...|Screens]]
+[[see all...|Screens]]
 
 ## Classes
 
@@ -78,4 +78,4 @@
 
 [AdventureNineSliceFrame](https://github.com/phroun/adventure-for-renpy/wiki/Classes#adventureninesliceframe)
 
-[[...|Classes]]
+[[see all...|Classes]]
