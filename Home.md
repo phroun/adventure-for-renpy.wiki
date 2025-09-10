@@ -2,7 +2,7 @@ Welcome to the adventure-for-renpy wiki!
 
 Documentation
 
-See the [[sidebar]]
+See the [[_Sidebar]]
 
 # [[Labels]]
 
