@@ -88,21 +88,21 @@ Used in the `init python` section of your `script.rpy`.
 
 ## Configuration Dictionaries
 
-[[Configuration Options/margins]]
+[[Configuration Options/margins]] — Margins for AdventureNineSlice graphics
 
-[[Configuration Options/toolbar_hints]]
+[[Configuration Options/toolbar_hints]] - Tooltip Hints for Toolbar Buttons
 
-[[Configuration Options/tool_icons]]
+[[Configuration Options/tool_icons]] - Icon Filenames for Toolbar Buttons
 
-[[Configuration Options/verb_icons]]
+[[Configuration Options/verb_icons]] - Icon Filenames for Interactable Verb Icons
 
-[[Configuration Options/verb_aliases]]
+[[Configuration Options/verb_aliases]] - Turn short or ambiguous verbs into their uniform canonical form
 
-[[Configuration Options/tag_aliases]]
+[[Configuration Options/tag_aliases]] - Global or per-room partial or full aliases for tags on either side of the match
 
-[[Configuration Options/tool_verbs]]
+[[Configuration Options/tool_verbs]] - List of verbs assigned to each Toolbar tool
 
-[[Configuration Options/choice_positions]]
+[[Configuration Options/choice_positions]] - Geometry for each predefined Choice Menu position
 
 ***
 
