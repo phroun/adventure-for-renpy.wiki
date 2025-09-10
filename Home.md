@@ -10,6 +10,8 @@ Visit the official (Adventure for Ren'Py Blog:
 
 [adventure-for-renpy.blogspot.com](https://adventure-for-renpy.blogspot.com/)
 
+If this is your first Adventure project, folow [#001: Creating Your First Avenure for Ren'Py Project](https://adventure-for-renpy.blogspot.com/2025/09/001-creating-your-first-adventure-for.html)
+
 # Download the Latest Release
 
 [github.com/phroun/adventure-for-renpy/releases/latest](https://github.com/phroun/adventure-for-renpy/releases/latest)
