@@ -88,7 +88,7 @@ Used in the `init python` section of your `script.rpy`.
 
 ## Configuration Dictionaries
 
-[[Configuration Options/margins]] — Margins for AdventureNineSlice graphics
+[[Configuration Options/margins]] — Margins for images used by the `AdventureNineSlice` displayable class 
 
 [[Configuration Options/toolbar_hints]] - Tooltip Hints for Toolbar Buttons
 
@@ -112,7 +112,7 @@ Used in the `init python` section of your `script.rpy`.
 
 [[Functions/player_chooses_to]] - Called to check if an action has occurred
 
-[[Functions/player_examines]] - Shortcut for multiple sets of 'elif payer_chooses_to("examine _x_"): say _y_'
+[[Functions/player_examines]] - Shortcut for multiple sets of `elif payer_chooses_to("examine _x_"): say _y_`
 
 ## General Functions:
 
@@ -146,7 +146,7 @@ Used in the `init python` section of your `script.rpy`.
 
 [[Functions/adventure_unset_set]] - Called to remove flags from a set
 
-[[Functions/adventure_boil_flgs]] - Called to manually cascade flags (useful prior to check_condition)
+[[Functions/adventure_boil_flgs]] - Called to manually cascade flags (useful prior to `check_condition`)
 
 ## Utility Functions:
 
@@ -162,7 +162,7 @@ Used in the `init python` section of your `script.rpy`.
 
 ## Internal Functions:
 
-[[Functions/adventure_init]] - Used to initialize the system the first tim adventure_input is invoked
+[[Functions/adventure_init]] - Used to initialize the system the first time `adventure_input` is invoked
 
 [[Functions/adventure_tooltip]] - Used to get the current tooltip text, or None
 
@@ -178,7 +178,7 @@ Used in the `init python` section of your `script.rpy`.
 
 [[Screens/adventure_tooltip]] - Override this to customize the display of the Tooltip
 
-[[Screens/adventure_toolbar]] - If you replace the overlay, you can use adventure_toolbar to add the toolbar back into it
+[[Screens/adventure_toolbar]] - If you replace the overlay, you can use `adventure_toolbar` to add the toolbar back into it
 
 ## Internal Screens:
 
@@ -186,6 +186,26 @@ Used in the `init python` section of your `script.rpy`.
 
 [[Screens/adventure_editor]] - This is overridden by the editor GUI when present
 
-[[Screens/adventure_icon_prompt]] - Used internally by the adventure_icon_prompt label
+[[Screens/adventure_icon_prompt]] - Used internally by the `adventure_icon_prompt` label
 
 [[Screens/adventure_alert_box]] - A stylized modal alert with an OK button
+
+***
+
+# [[Classes]]
+
+## Displayable Classes
+
+[[Classes/AdventureStore]] - Constructor for the `adventure` store which holds all Configuration Options and state variables.
+
+[[Classes/AdventureNineSliceFrame]] - Used for choice prompts, toolbar backdrop, and more.  A simple Nine Slice displayable for rectangular backgounds which retrieves its margin data from `adventure.margins`, and allows for child content.
+
+## Internal Classes
+
+[[Classes/AdventureGetMousePosition]] - Used internally by the `adventure_interaction` screen for tracking mouse interactions.
+
+[[Classes/AdventureBaseConditionProcessor]]
+
+[[Classes/AdventureConditionValidator]]
+
+[[Classes/AdventureConditionEvaluator]]
