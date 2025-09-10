@@ -1,10 +1,12 @@
 Welcome to the adventure-for-renpy wiki!
 
-Documentation
+# Documentation
 
-See the [[_Sidebar]]
+See the documentation index in the sidebar.
 
-# [[Labels]]
+# How-To Guides
+
+Visit the official (Adventure for Ren'Py Blog)[https://adventure-for-renpy.blogspot.com/]
 
 # [[Configuration Options]]
 
