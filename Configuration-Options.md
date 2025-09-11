@@ -48,6 +48,8 @@ Used in the `init python` section of your `script.rpy`.
     adventure.images_base = "images"
 ```
 
+You probably don't need to change this, unless you want to install your iconsets somewhere other than your images folder.
+
 ## [[iconset]]
 
 ```rpy
@@ -80,6 +82,8 @@ Used in the `init python` section of your `script.rpy`.
     adventure.toolbar_icons_base = "images"
 ```
 
+You probably don't need to change this, unless you want to install your toolbar iconsets somewhere other than your images folder.
+
 ## [[toolbar_iconset]]
 
 ```rpy
@@ -98,11 +102,15 @@ Used in the `init python` section of your `script.rpy`.
     adventure.toolbar_anchor = 0.5
 ```
 
+How far along the specified edge you'd like to fit the toolbar.  If you've chosen top or bottom, 0 = left, 0.5 is middle, 1 = right, and anything in between works as well.  If you've chosen left or right, 0 = top, 0.5 is middle, 1 = bottom, or anything in between.
+
 ## [[toolbar_margin_edge]]
 
 ```rpy
     adventure.toolbar_margin_edge = 40
 ```
+
+This is the distance between the edge of the screen and the toolbar.
 
 ## [[toolbar_margin_start]]
 
@@ -110,11 +118,15 @@ Used in the `init python` section of your `script.rpy`.
     adventure.toolbar_margin_start = 20
 ```
 
+This is some extra space reserved at the top (for vertical toolbars) or left (for horizontal toolbars) of the screen, which won't be used for calculating the toolbar position.
+
 ## [[toolbar_margin_end]]
 
 ```rpy
     adventure.toolbar_margin_end = 20
 ```
+
+This is some extra space reserved at the bottom (for vertical toolbars) or right (for horizontal toolbars) of the screen, which won't be used for calculating the toolbar position.
 
 ## [[toolbar_bg_opacity]]
 
@@ -122,11 +134,15 @@ Used in the `init python` section of your `script.rpy`.
     adventure.toolbar_bg_opacity = 0.5
 ```
 
+Between 0 (invisible) and 1 (fuly opasque), this is the opacity of the overall toolbar background graphic (but not the buttons themselves.)
+
 ## [[toolbar_icons]]
 
 ```rpy
     adventure.toolbar_icons = ["auto", "ex", "inventory"]
 ```
+
+This specifies which buttons to include in your game’s toolbar, and what their sequence should be.  Only recognized names will be included on the bar.
 
 ## [[toolbar_menu]]
 
@@ -134,11 +150,15 @@ Used in the `init python` section of your `script.rpy`.
     adventure.toolbar_menu = "touch_only"
 ```
 
+This controls in what environments the hamburger menu button apears (not yet implemented.)
+
 ## [[toolbar_inventory_expand]]
 
 ```rpy
     adventure.toolbar_inventory_expand = True
 ```
+
+If `True`, your inventory will be expanded onto the bar as individual items.  If `False`, you will get a single bag item with which to summon the inventory screen. (Not yet implemented.)
 
 ## [[toolbar_draw_order_reversed]]
 
