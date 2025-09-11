@@ -128,7 +128,7 @@
 
 ### Configuration Dictionaries
 
-[margins](https://github.com/phroun/adventure-for-renpy/wiki/Configuration-Options#margins)
+[slice_metrics](https://github.com/phroun/adventure-for-renpy/wiki/Configuration-Options#slice_metrics)
 
 [toolbar_hints](https://github.com/phroun/adventure-for-renpy/wiki/Configuration-Options#toolbar_hints)
 
