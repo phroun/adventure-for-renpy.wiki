@@ -197,8 +197,19 @@ Used in the `init python` section of your `script.rpy`.
 Margins for images used by the `AdventureNineSlice` displayable class 
 
 ```rpy
-    adventure.margins
+    adventure.margins["images/myimage.png"] = {
+        "left": 400,
+        "top": 36,
+        "right": 36,
+        "bottom": 36,
+        "source_render_width": 1000,
+        "source_render_height": None,
+    }
 ```
+
+The `source_render_width` or `source_render_height` value is only used for scaling, and one or both may be omitted (or set to None).  They represent the intended on-screen width and height of the original source image (unsliced) if it were to be displayed on the screen normally.  If one is omitted, the other will be used and aspect ratio will be maintained.  If both are omitted, the file's original size in pixels will be taken as its intended native size.  This option lets you draw your art at a higher resolution, but then use it at the appropriate screen resolution.
+
+The other four values are how far from the left, top, right, and bottom edge of the original file (unscaled) the virtual slices should be made.  When the AdventureNineSlice class renders a rectangle of a particular size, the area between the left and right slice will be stretched or shrunk as needed.  Likewise, the area between the top and bottom slice will be stretched or shrunk as needed.
 
 ## [[toolbar_hints]]
 
