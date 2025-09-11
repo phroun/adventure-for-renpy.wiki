@@ -210,7 +210,7 @@ If `True`, your inventory will be expanded onto the bar as individual items.  If
     adventure.choice_position = "right"
 ```
 
-Adventure comes configured with the following predefined choice menu positions: `"center"`, `"bottom"`, `"right"`, `"left"`, or `"top"`.  You may further customize or define additional layouts by modifying the `choice_positions` dictionary, and by setting the values of `choice_frame`, `choice_frame_hover`, `choice_frame_selected`, `choice_textcolor`, `choice_textcolor_hover`, and `choice_textcolo_selected`.
+Adventure comes configured with the following predefined choice menu positions: `"center"`, `"bottom"`, `"right"`, `"left"`, or `"top"`.  You may further customize or define additional layouts by modifying the `choice_positions` dictionary, or by setting the following related configuration values:  `choice_frame`, `choice_frame_hover`, `choice_frame_selected`, `choice_textcolor`, `choice_textcolor_hover`, and `choice_textcolor_selected`.
 
 ## [[choice_frame]]
 
