@@ -216,7 +216,7 @@ The other four values are how far from the left, top, right, and bottom edge of 
 Tooltip Hints for Toolbar Buttons
 
 ```rpy
-    adventure.toolbar_hints
+    adventure.toolbar_hints["auto"] = "Interact with Scene"
 ```
 
 ## [[tool_icons]]
@@ -224,7 +224,7 @@ Tooltip Hints for Toolbar Buttons
 Icon Filenames for Toolbar Buttons
 
 ```rpy
-    adventure.tool_icons
+    adventure.tool_icons["auto"] = "mode-operate.png"  # Use the hand icon instead of the arrow for the "auto" tool.
 ```
 
 ## [[verb_icons]]
@@ -232,15 +232,22 @@ Icon Filenames for Toolbar Buttons
 Icon Filenames for Interactable Verb Icons
 
 ```rpy
-    adventure.verb_icons
+    adventure.verb_icons["ex"]["smell"] = ("verb-smell.png", "smell;sniff;inhale")
 ```
+
+Defines a new possible verb icon within one of the four layers ("ex", "say", "op", or "go"), and one or more verbs associated with this icon.  The icon file must exist within the folder for your selected iconset.
 
 ## [[verb_aliases]]
 
-Turn short or ambiguous verbs into their uniform canonical form
-
 ```rpy
-    adventure.verb_aliases
+    adventure.verb_aliases["x"] = "examine"
+```
+
+This translation table is used to turn short forms of verbs into their proper canonical form before comparison, and in history logging.  The table comes pre-populated with the following values:
+
+```
+        op → operate
+        ex → examine
 ```
 
 ## [[tag_aliases]]
@@ -248,21 +255,31 @@ Turn short or ambiguous verbs into their uniform canonical form
 Global or per-room partial or full aliases for tags on either side of the match
 
 ```rpy
-    adventure.tag_aliases
+    adventure.tag_aliases["lift"] = ["elevator"]
 ```
+
+Thie defines an equivalency between `lift` and `elevator`, if either one occurs as a tag, it will match either one in the noun portion of a `player_chooses_to()` command string.
 
 ## [[tool_verbs]]
 
-List of verbs assigned to each Toolbar tool
-
 ```rpy
-    adventure.tool_verbs
+    adventure.tool_verbs["ex"].append("study")
 ```
+
+This adds a new verb to one of the existing tools, which may afterwards be used in `player_chooses_to()` command strings.
 
 ## [[choice_positions]]
 
-Geometry for each predefined Choice Menu position
+Geometry for Choice Menu position templates:
 
 ```rpy
-    adventure.choice_positions
+    adventure.choice_positions["left_quarter"] = {
+        "xpos": 0,
+        "ypos": 0,
+        "xanchor": 0,
+        "yanchor": 0,
+        "yalign": 0,
+        "width": 0.25,
+        "height": 1
+    }
 ```
