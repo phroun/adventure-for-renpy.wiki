@@ -56,6 +56,12 @@
 
 ## Configuration Options
 
+### Game Options
+
+[generate_icons](https://github.com/phroun/adventure-for-renpy/wiki/Configuration-Options#generate_icons)
+
+[game_icon](https://github.com/phroun/adventure-for-renpy/wiki/Configuration-Options#game_icon)
+
 ### Editor Options
 
 [guiscale](https://github.com/phroun/adventure-for-renpy/wiki/Configuration-Options#guiscale)
