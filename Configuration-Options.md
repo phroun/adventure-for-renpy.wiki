@@ -212,12 +212,12 @@ If `True`, your inventory will be expanded onto the bar as individual items.  If
 
 # Configuration Dictionaries
 
-## [[margins]]
+## [[slice_metrics]]
 
-Margins for images used by the `AdventureNineSlice` displayable class 
+Metrics for images used by the `AdventureNineSlice` displayable class 
 
 ```rpy
-    adventure.margins["images/myimage.png"] = {
+    adventure.slice_metrics["images/myimage.png"] = {
         "left": 400,
         "top": 36,
         "right": 36,
