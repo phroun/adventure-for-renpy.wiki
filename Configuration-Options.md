@@ -106,6 +106,8 @@ If the specified iconset isn't found in your `images_base` folder, the default i
     adventure.toolbar_position = "bottom"
 ```
 
+Valid toolbar positions are `"bottom"`, `"right"`, `"left"`, `"top"`, or `"none"`
+
 ## [[toolbar_icons_base]]
 
 ```rpy
