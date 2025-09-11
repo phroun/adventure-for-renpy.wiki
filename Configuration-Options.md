@@ -62,6 +62,10 @@ The filename to use for your game’s Window and Application icon.  The recommen
     adventure.action_tip = True
 ```
 
+If `action_tip` is set to `True`, Adventure takes one pass through each room loop to see what `potential player_chooses_to()` commands will match, and uses these as the Tooltip while hovering over icons and polygons capable of generating these command matches.
+
+If `action_tip` is set to `False`, there will be no Tooltips available on icons or polygons.
+
 # Interactable Verb Icon Options
 
 ## [[images_base]]
