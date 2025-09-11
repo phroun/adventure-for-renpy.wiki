@@ -82,6 +82,10 @@ You probably don't need to change this, unless you want to install your iconsets
     adventure.iconset = "free-icons"
 ```
 
+Change this to the folder name containing your custom iconset, which exists within your `images_base` folder.  In addition to `.png` files, this folder will also need to contain an .rpy file with iconset metrics, named the same as the iconset folder itself, but with an `.rpy` extension at the end.
+
+If the specified iconset isn't found in your `images_base` folder, the default iconset(s) that ship with Adventure for Ren'Py will also be scanned.  (Currently this is only `free-icons`)
+
 ## [[iconzoom]]
 
 ```rpy
@@ -115,6 +119,10 @@ You probably don't need to change this, unless you want to install your toolbar 
 ```rpy
     adventure.toolbar_iconset = "free-icons"
 ```
+
+Change this to the folder name containing your custom toolbar iconset, which exists within your `images_base` folder.  In addition to `.png` files, this folder will also need to contain an .rpy file with iconset metrics, named the same as the iconset folder itself, but with an `.rpy` extension at the end.
+
+If the specified toolbar iconset isn't found in your `images_base` folder, the default toolbar iconset(s) that ship with Adventure for Ren'Py will also be scanned.  (Currently this is only `free-icons`)
 
 ## [[toolbar_iconzoom]]
 
