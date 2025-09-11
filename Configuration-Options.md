@@ -1,5 +1,27 @@
 Used in the `init python` section of your `script.rpy`.
 
+# Game Options
+
+## [[generate_icons]]
+
+```rpy
+    adventure.generate_icons = True
+```
+
+When set to `True` (the default value), the Adventure Editor GUI will prompt you to install the Window and Application icon specified by `adventure.game_icon` into your project, automatically converting it to a macOS .icns, a Windows .ico file, and an appropriately sized Window icon.
+
+This prompt will only appear if you are in Development mode and Adventure detects that the specified icon isn't already installed.
+
+If set to `False`, you will be responsible to create and install your own Window and Application icons.
+
+## [[game_icon]]
+
+```rpy
+    adventure.game_icon = "images/my-game-icon.png"
+```
+
+The filename to use for your game’s Window and Application icon.  The recommended format is a 512x512 PNG with alpha transparency.  This option will only be applicable if the `adventure.generate_icons` option is set to `True`.
+
 # Editor Options
 
 ## [[guiscale]]
