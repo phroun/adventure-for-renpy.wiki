@@ -114,8 +114,6 @@
 
 [toolbar_inventory_expand](https://github.com/phroun/adventure-for-renpy/wiki/Configuration-Options#toolbar_inventory_expand)
 
-[toolbar_draw_order_reversed](https://github.com/phroun/adventure-for-renpy/wiki/Configuration-Options#toolbar_draw_order_reversed)
-
 ### Choice Menu Options
 
 [choice_position](https://github.com/phroun/adventure-for-renpy/wiki/Configuration-Options#choice_position)
