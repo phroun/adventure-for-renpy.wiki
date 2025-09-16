@@ -196,12 +196,6 @@ This controls in what environments the hamburger menu button apears (not yet imp
 
 If `True`, your inventory will be expanded onto the bar as individual items.  If `False`, you will get a single bag item with which to summon the inventory screen. (Not yet implemented.)
 
-## [[toolbar_draw_order_reversed]]
-
-```rpy
-    adventure.toolbar_draw_order_reversed = False
-```
-
 # Choice Menu Options
 
 ## [[choice_position]]
