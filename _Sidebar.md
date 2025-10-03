@@ -42,6 +42,16 @@
 
 [adventure_check_condition](https://github.com/phroun/adventure-for-renpy/wiki/Functions#adventure_check_condition)
 
+### Story Setting Functions:
+
+[adventure_story_base_date](https://github.com/phroun/adventure-for-renpy/wiki/Functions#adventure_story_base_date)
+
+[adventure_story_base_locale](https://github.com/phroun/adventure-for-renpy/wiki/Functions#adventure_story_base_locale)
+
+[adventure_locale](https://github.com/phroun/adventure-for-renpy/wiki/Functions#adventure_locale)
+
+[adventure_get_setting](https://github.com/phroun/adventure-for-renpy/wiki/Functions#adventure_get_setting)
+
 ### Utility Functions:
 
 [adventure_cached_exists](https://github.com/phroun/adventure-for-renpy/wiki/Functions#adventure_cached_exists)
