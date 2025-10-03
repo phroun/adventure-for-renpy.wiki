@@ -52,6 +52,47 @@ Called to validate syntax of a flag condition expression string
 
 Called to evaluate a flag condition expression string
 
+# Story Setting Related Functions
+
+## [[adventure_story_base_date]]
+
+This sets the origin point for your story's date calculation.  It accepts a string with plain english dates, including optional day of week and year.
+
+If the day of week is specified, and it differs from the day of week in reality for the given date, this will force the game into a world where the specified date actually did fall on the given day of the week.  This is not a bug.  For instance:  In reality, "January 1, 1995" fell on a Sunday, but if you specify "Thursday, January 1, 1995" the day cycle in your story's universe will be coerced to align with what has been specified, and all other dates will also fall four days later in the week cycle than they would in reality.
+
+The date given will also become "Day 1" in the story clock.
+
+## [[adventure_story_base_locale]]
+
+This sets the origin place for your story's date and time calculations.  Accepts a string with the locale name or search term.  We have predefined locales for most major cities and worldwide tourist destinations, so you can specify something like "Houston" or "Berlin" or "Kolkota" or "Hong Kong" and Adventure should follow with no problem.
+
+If you need to define a custom locale, for any reason, you may do the following to add it to the system with its own short identifier, full name, latitude, longitude, and the appropriate IANA timezone specifier:
+
+```rpy
+    adventure_time_locales["Maycombe"] = ("Maycombe, Alabama", 31.5279, -87.3247, "America/Chicago")
+```
+
+The supported IANA timezones are listed in `tzdata.py`.  If you need to add another, you can assign an entry to adventure_tzdata in a similar fashion.  The America/Chicago timezone is already present, but if we were going to add it manually, it would be done like this:
+
+```rpy
+    adventure_tzdata["America/Chicago"] = {
+        "utc_offset_std": -6,
+        "utc_offset_dst": -5,
+        "dst_start": "Second Sunday in March",
+        "dst_end": "First Sunday in November",
+        "dst_rule": "Central Daylight Time (CDT)"
+    }
+```
+
+## [[adventure_locale]]
+
+This sets the current locale for the present scene in the story, and follows all the same particulars as `adventure_story_base_locale`.
+If left unspecified, the locale will be assumed to be the base locale.
+
+## [[adventure_get_setting]]
+
+Returns the base locale, the current locale, the current date, sunrise and sunset times for each.
+
 # Utility Functions:
 
 ## [[adventure_cached_exists]]
