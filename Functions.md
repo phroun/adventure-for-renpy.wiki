@@ -52,7 +52,7 @@ Called to validate syntax of a flag condition expression string
 
 Called to evaluate a flag condition expression string
 
-# Story Setting Related Functions
+# Story Setting Related Functions:
 
 ## [[adventure_story_base_date]]
 
