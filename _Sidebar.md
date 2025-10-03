@@ -42,7 +42,7 @@
 
 [adventure_check_condition](https://github.com/phroun/adventure-for-renpy/wiki/Functions#adventure_check_condition)
 
-### Story Setting Functions:
+### Story Setting Related Functions:
 
 [adventure_story_base_date](https://github.com/phroun/adventure-for-renpy/wiki/Functions#adventure_story_base_date)
 
